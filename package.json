@@ -1,0 +1,30 @@
+{
+  "name": "agent-lint",
+  "version": "1.0.0",
+  "description": "Zero-dependency linter and security auditor for CLAUDE.md, AGENTS.md, SKILL.md, and .mcp.json files.",
+  "type": "module",
+  "main": "./src/index.js",
+  "exports": {
+    ".": "./src/index.js"
+  },
+  "bin": {
+    "agent-lint": "./bin/cli.js"
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "keywords": [
+    "claude",
+    "claude-code",
+    "mcp",
+    "agents-md",
+    "agent-skills",
+    "linter",
+    "security",
+    "zero-dependency"
+  ],
+  "license": "MIT",
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}
