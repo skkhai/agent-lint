@@ -11,3 +11,20 @@ Zero-dependency linter, token-budget auditor, and secret scanner for `CLAUDE.md`
 ## CLI Usage
 ```bash
 npx agent-lint .
+```
+
+## Programmatic Library API
+```javascript
+import { lintDirectory, lintMcpConfig, lintSkillMarkdown } from 'agent-lint';
+
+const issues = lintDirectory('./my-repo');
+console.log(issues);
+```
+
+## Run Tests
+```bash
+npm test
+```
+
+## License
+MIT
